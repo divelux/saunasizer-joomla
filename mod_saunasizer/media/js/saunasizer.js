@@ -121,7 +121,13 @@
         el.hidden = !code;
         el.textContent = code ? errText(k, code) : '';
       });
-      var bad = function (names, on) { names.forEach(function (n) { inp(n).setAttribute('aria-invalid', on ? 'true' : 'false'); }); };
+      var bad = function (names, on) {
+        names.forEach(function (n) {
+          // Only mark bad fields; some themes style aria-invalid="false" as "valid".
+          if (on) inp(n).setAttribute('aria-invalid', 'true');
+          else inp(n).removeAttribute('aria-invalid');
+        });
+      };
       bad(['l-ft', 'l-in', 'l-m'], errors && errors.length);
       bad(['w-ft', 'w-in', 'w-m'], errors && errors.width);
       bad(['h-ft', 'h-in', 'h-m'], errors && errors.height);

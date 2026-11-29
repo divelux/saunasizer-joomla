@@ -111,3 +111,25 @@
   .ssz-wrap { grid-template-columns: minmax(0, 380px) minmax(0, 1fr); gap: 40px; }
   .ssz-form { position: sticky; top: 16px; align-self: start; }
 }
+
+/* ---------- defensive resets for classless or form-styling themes ---------- */
+.saunasizer .ssz-seg, .saunasizer .ssz-num, .saunasizer .ssz-check { margin: 0; }
+.saunasizer .ssz-seg { width: 100%; }
+.saunasizer .ssz-num > span:first-child { position: static; display: block; margin: 0 0 4px; }
+.saunasizer .ssz-num { display: flex; flex-direction: column; justify-content: flex-end; }
+.saunasizer .ssz-num > span:first-child { font-size: .875rem; line-height: 1.3; padding: 0; color: var(--ssz-muted); }
+.saunasizer .ssz-num > .ssz-inp, .saunasizer .ssz-dim .ssz-inp { position: relative; display: flex; top: auto; left: auto; transform: none; padding: 0; margin: 0; font-size: inherit; opacity: 1; pointer-events: auto; }
+.saunasizer .ssz-seg > span, .saunasizer .ssz-check > span { position: static; transform: none; }
+.saunasizer .ssz-inp input {
+  width: 100%; height: auto; min-height: 46px; margin: 0; padding: 8px 48px 8px 12px; line-height: 1.2;
+  border: 1px solid var(--ssz-ink-2); border-radius: var(--ssz-r); background: #fff; background-image: none; box-shadow: none; color: var(--ssz-ink);
+}
+.saunasizer .ssz-inp input[aria-invalid="true"] { border-color: var(--ssz-error); box-shadow: inset 0 0 0 1px var(--ssz-error); }
+.saunasizer .ssz-seg input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; }
+.saunasizer .ssz-check input { width: 22px; height: 22px; margin: 0; }
+.saunasizer .ssz-list, .saunasizer .ssz-notes { padding: 0; list-style: none; }
+.saunasizer .ssz-list li, .saunasizer .ssz-notes li { list-style: none; }
+.saunasizer .ssz-list li::marker, .saunasizer .ssz-notes li::marker { content: none; }
+.saunasizer fieldset { margin: 0; padding: 0; border: 0; }
+.saunasizer legend { padding: 0; float: none; width: auto; }
+.saunasizer table { margin: 0; }
