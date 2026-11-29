@@ -19,7 +19,7 @@ A sauna heater size calculator module for Joomla 4.4 and 5. Put it in any module
 
 1. Download `dist/mod_saunasizer-1.0.0.zip` (or the file from the documentation page).
 2. Joomla administrator: **System → Install → Extensions → Upload Package File**.
-3. **Content → Site Modules → New → SaunaSizer - Sauna Heater Size Calculator**, pick a position and menu assignment, save.
+3. **Content → Site Modules → New → SaunaSizer**, pick a position and menu assignment, save.
 
 Updates arrive through the Joomla updater (`updates.xml` in this repository).
 
