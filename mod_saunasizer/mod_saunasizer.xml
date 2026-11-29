@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="module" client="site" method="upgrade">
+	<name>mod_saunasizer</name>
+	<author>DIVELUX</author>
+	<creationDate>2026-11-29</creationDate>
+	<copyright>(C) 2026 DIVELUX Inc.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail>hello@diveluxsaunahat.com</authorEmail>
+	<authorUrl>https://divelux.github.io/saunasizer-joomla/</authorUrl>
+	<version>1.0.0</version>
+	<description>MOD_SAUNASIZER_XML_DESCRIPTION</description>
+	<namespace path="src">Divelux\Module\Saunasizer</namespace>
+	<files>
+		<folder module="mod_saunasizer">services</folder>
+		<folder>src</folder>
+		<folder>tmpl</folder>
+		<filename>LICENSE.txt</filename>
+	</files>
+	<languages folder="language">
+		<language tag="en-GB">en-GB/mod_saunasizer.ini</language>
+		<language tag="en-GB">en-GB/mod_saunasizer.sys.ini</language>
+	</languages>
+	<media destination="mod_saunasizer" folder="media">
+		<filename>joomla.asset.json</filename>
+		<folder>css</folder>
+		<folder>js</folder>
+	</media>
+	<config>
+		<fields name="params">
+			<fieldset name="basic">
+				<field
+					name="unit"
+					type="list"
+					label="MOD_SAUNASIZER_FIELD_UNIT_LABEL"
+					description="MOD_SAUNASIZER_FIELD_UNIT_DESC"
+					default="ft"
+					validate="options"
+					>
+					<option value="ft">MOD_SAUNASIZER_UNIT_FT</option>
+					<option value="m">MOD_SAUNASIZER_UNIT_M</option>
+				</field>
+				<field
+					name="heater"
+					type="list"
+					label="MOD_SAUNASIZER_FIELD_HEATER_LABEL"
+					default="electric"
+					validate="options"
+					>
+					<option value="electric">MOD_SAUNASIZER_HEATER_ELECTRIC</option>
+					<option value="wood">MOD_SAUNASIZER_HEATER_WOOD</option>
+				</field>
+				<field
+					name="show_rules"
+					type="radio"
+					label="MOD_SAUNASIZER_FIELD_SHOW_RULES_LABEL"
+					description="MOD_SAUNASIZER_FIELD_SHOW_RULES_DESC"
+					layout="joomla.form.field.radio.switcher"
+					default="1"
+					filter="integer"
+					>
+					<option value="0">JHIDE</option>
+					<option value="1">JSHOW</option>
+				</field>
+				<field
+					name="show_method"
+					type="radio"
+					label="MOD_SAUNASIZER_FIELD_SHOW_METHOD_LABEL"
+					description="MOD_SAUNASIZER_FIELD_SHOW_METHOD_DESC"
+					layout="joomla.form.field.radio.switcher"
+					default="1"
+					filter="integer"
+					>
+					<option value="0">JHIDE</option>
+					<option value="1">JSHOW</option>
+				</field>
+				<field
+					name="load_css"
+					type="radio"
+					label="MOD_SAUNASIZER_FIELD_LOAD_CSS_LABEL"
+					description="MOD_SAUNASIZER_FIELD_LOAD_CSS_DESC"
+					layout="joomla.form.field.radio.switcher"
+					default="1"
+					filter="integer"
+					>
+					<option value="0">JNO</option>
+					<option value="1">JYES</option>
+				</field>
+				<field
+					name="credit"
+					type="radio"
+					label="MOD_SAUNASIZER_FIELD_CREDIT_LABEL"
+					description="MOD_SAUNASIZER_FIELD_CREDIT_DESC"
+					layout="joomla.form.field.radio.switcher"
+					default="0"
+					filter="integer"
+					>
+					<option value="0">JHIDE</option>
+					<option value="1">JSHOW</option>
+				</field>
+			</fieldset>
+			<fieldset name="advanced">
+				<field
+					name="layout"
+					type="modulelayout"
+					label="JFIELD_ALT_LAYOUT_LABEL"
+					class="form-select"
+					validate="moduleLayout"
+				/>
+				<field
+					name="moduleclass_sfx"
+					type="textarea"
+					label="COM_MODULES_FIELD_MODULECLASS_SFX_LABEL"
+					rows="3"
+					validate="CssIdentifier"
+				/>
+			</fieldset>
+		</fields>
+	</config>
+	<updateservers>
+		<server type="extension" priority="1" name="SaunaSizer for Joomla updates">https://divelux.github.io/saunasizer-joomla/updates.xml</server>
+	</updateservers>
+</extension>

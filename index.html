@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SaunaSizer for Joomla: sauna heater size calculator module</title>
+<meta name="description" content="SaunaSizer is a GPL module for Joomla 4.4 and 5 that adds a sauna heater size calculator to any position. Download, install steps, options and support.">
+<link rel="canonical" href="https://divelux.github.io/saunasizer-joomla/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SaunaSizer for Joomla">
+<meta property="og:description" content="A sauna heater size calculator module for Joomla 4.4 and 5. Free, GPL, no external requests.">
+<meta property="og:url" content="https://divelux.github.io/saunasizer-joomla/">
+<meta property="og:image" content="https://divelux.github.io/saunasizer-joomla/shots/module-desktop.png">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="docs.css">
+<link rel="stylesheet" href="mod_saunasizer/media/css/saunasizer.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "SaunaSizer for Joomla",
+  "softwareVersion": "1.0.0",
+  "applicationCategory": "WebApplication",
+  "operatingSystem": "Joomla 4.4, Joomla 5",
+  "license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+  "downloadUrl": "https://divelux.github.io/saunasizer-joomla/dist/mod_saunasizer-1.0.0.zip",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "author": { "@type": "Organization", "name": "DIVELUX", "url": "https://diveluxsaunahat.com" }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="wrap bar">
+  <a href="https://diveluxsaunahat.com" aria-label="DIVELUX home"><img src="assets/logo-dark.png" width="901" height="127" alt="DIVELUX"></a>
+  <nav aria-label="Page sections"><a href="#download">Download</a> <a href="#docs">Documentation</a> <a href="#support">Support</a></nav>
+</header>
+
+<main id="main">
+  <div class="wrap hero">
+    <p class="kicker">Module for Joomla 4.4 and 5 &middot; version 1.0.0 &middot; GPL</p>
+    <h1>SaunaSizer for Joomla</h1>
+    <p class="lead">A sauna heater size calculator you can drop into any module position. Visitors enter the inside size of the hot room, the glass and stone, and whether the walls are bare log. The module works out the calculated volume the way heater manuals do and, for an electric heater, a power range in kW.</p>
+    <p class="actions"><a class="btn btn--go" href="dist/mod_saunasizer-1.0.0.zip" download>Download mod_saunasizer 1.0.0 (ZIP)</a> <a class="btn" href="https://github.com/divelux/saunasizer-joomla">Source on GitHub</a></p>
+  </div>
+
+  <section class="wrap demo" aria-labelledby="demo-h">
+    <h2 id="demo-h">Try it</h2>
+    <p class="muted">This is the module's own output, copied from a Joomla 5 test site, running here with the same script and styles.</p>
+    <div class="demo-box">
+<div class="saunasizer" id="saunasizer-demo"
+    data-unit="ft" data-heater="electric" data-strings="{&quot;check_head&quot;:&quot;Check the numbers&quot;,&quot;check_sub&quot;:&quot;One of the measurements is missing or outside what this calculator covers. Fix the marked field and the result comes back.&quot;,&quot;err_missing_length&quot;:&quot;Enter the length.&quot;,&quot;err_missing_width&quot;:&quot;Enter the width.&quot;,&quot;err_missing_height&quot;:&quot;Enter the height.&quot;,&quot;err_range_length&quot;:&quot;Check the length: this calculator covers rooms from 3 ft to 19 ft 8 in (0.9 to 6 m) a side.&quot;,&quot;err_range_width&quot;:&quot;Check the width: this calculator covers rooms from 3 ft to 19 ft 8 in (0.9 to 6 m) a side.&quot;,&quot;err_range_height&quot;:&quot;Check the height: this calculator covers ceilings from 5 ft 7 in to 9 ft 10 in (1.7 to 3 m).&quot;,&quot;err_range_glass&quot;:&quot;Check the glass area.&quot;,&quot;err_range_masonry&quot;:&quot;Check the stone, tile or brick area.&quot;,&quot;err_faces&quot;:&quot;Glass plus stone is more than the whole surface of this room. Check the areas.&quot;,&quot;kicker_electric&quot;:&quot;Electric heater for this room&quot;,&quot;headline_kw&quot;:&quot;%1$s to %2$s kW&quot;,&quot;sub_electric_plain&quot;:&quot;This room has a volume of %s. Shop for a heater whose rated room range includes that volume, ideally near the middle.&quot;,&quot;sub_electric_log&quot;:&quot;With the log walls counted, this room heats like one of %s. Shop for a heater whose rated room range includes that volume, ideally near the middle.&quot;,&quot;sub_electric_cold&quot;:&quot;With the cold surfaces counted, this room heats like one of %s. Shop for a heater whose rated room range includes that volume, ideally near the middle.&quot;,&quot;sub_electric_both&quot;:&quot;With the log walls and cold surfaces counted, this room heats like one of %s. Shop for a heater whose rated room range includes that volume, ideally near the middle.&quot;,&quot;kicker_wood&quot;:&quot;Wood-burning stove for this room&quot;,&quot;headline_wood&quot;:&quot;A stove for %s&quot;,&quot;sub_wood&quot;:&quot;Wood stoves are sold by the room volume they suit, not by kilowatts. Look for one whose rated range includes %s, ideally near the middle.&quot;,&quot;cuft&quot;:&quot;%s cu ft&quot;,&quot;m3&quot;:&quot;%s m³&quot;,&quot;sqft&quot;:&quot;%s sq ft&quot;,&quot;m2&quot;:&quot;%s m²&quot;,&quot;area_ft&quot;:&quot;sq ft&quot;,&quot;area_m&quot;:&quot;m²&quot;,&quot;areahint_ft&quot;:&quot;Area is width times height. A glass door 2 ft wide and 6 ft tall is 12 sq ft. Leave at 0 if there is none.&quot;,&quot;areahint_m&quot;:&quot;Area is width times height. A glass door 0.6 m wide and 1.9 m tall is 1.14 m². Leave at 0 if there is none.&quot;,&quot;stat_volume&quot;:&quot;Room volume&quot;,&quot;stat_surface&quot;:&quot;Glass and stone&quot;,&quot;stat_surface_adds&quot;:&quot;counts as %s more&quot;,&quot;stat_surface_none&quot;:&quot;nothing to add&quot;,&quot;stat_log&quot;:&quot;Log walls&quot;,&quot;stat_log_yes&quot;:&quot;× 1.5&quot;,&quot;stat_log_no&quot;:&quot;No&quot;,&quot;stat_log_yes_sub&quot;:&quot;room volume multiplied&quot;,&quot;stat_log_no_sub&quot;:&quot;no multiplier&quot;,&quot;stat_calc&quot;:&quot;Calculated volume&quot;,&quot;note_surface&quot;:&quot;Glass and stone make up %s%% of the calculated volume. With this much uninsulated surface, ask the manufacturer before you buy.&quot;,&quot;note_log&quot;:&quot;Bare log walls soak up heat, so the room volume is multiplied by 1.5 (Harvia).&quot;,&quot;note_tall_ft&quot;:&quot;A tall ceiling adds air to heat. Every extra foot of height adds %s cu ft to this room.&quot;,&quot;note_tall_m&quot;:&quot;A tall ceiling adds air to heat. Every extra 10 cm of height adds %s m³ to this room.&quot;,&quot;use_e1_strong&quot;:&quot;%s kW is the average rule.&quot;,&quot;use_e1&quot;:&quot;Harvia and HUUM both size at 1 kW for each cubic meter of calculated volume.&quot;,&quot;use_e2_strong&quot;:&quot;%s kW is the low end.&quot;,&quot;use_e2&quot;:&quot;It is the 1 kW per 50 cu ft shortcut, which is also where Harvia&#039;s own worked example lands. Do not go below it.&quot;,&quot;use_e3_strong&quot;:&quot;The model&#039;s printed room range decides.&quot;,&quot;use_e3&quot;:&quot;Every heater lists a minimum and maximum room volume. Harvia&#039;s advice is to pick the model where your calculated volume sits near the middle, not at either end.&quot;,&quot;use_e4_strong&quot;:&quot;Too small wears out sooner.&quot;,&quot;use_e4&quot;:&quot;An undersized heater has to run longer and harder (Harvia). A bigger heater does not by itself give better steam (HUUM); stone mass matters too.&quot;,&quot;use_e5_strong&quot;:&quot;Wiring comes with the power.&quot;,&quot;use_e5&quot;:&quot;Breaker size, wire gauge and voltage are in the heater manual. A licensed electrician should confirm your panel can carry it.&quot;,&quot;use_w1_strong&quot;:&quot;Shop by volume.&quot;,&quot;use_w1&quot;:&quot;Each wood stove lists the room volume it suits as a range in cubic meters. In Harvia&#039;s example a calculated volume of about 14 m³ points to a stove rated for 10 to 20 m³.&quot;,&quot;use_w2_strong&quot;:&quot;Some reserve, not too much.&quot;,&quot;use_w2&quot;:&quot;HUUM suggests a little headroom so the stove is not fired flat out, and warns that a stove that is too powerful heats the room before the stones are hot enough for steam.&quot;,&quot;use_w3_strong&quot;:&quot;Clearances and chimney come first.&quot;,&quot;use_w3&quot;:&quot;Follow the safety distances in the stove manual and your local building and fire code. Have the installation inspected.&quot;,&quot;rule_harvia&quot;:&quot;Harvia&quot;,&quot;rule_huum&quot;:&quot;HUUM&quot;,&quot;rule_huumna&quot;:&quot;HUUM, North American sheet&quot;,&quot;per_ft&quot;:&quot;%s cu ft per sq ft&quot;,&quot;per_m&quot;:&quot;%s m³ per m²&quot;,&quot;rule_log_suffix&quot;:&quot;%s, log walls × 1.5&quot;,&quot;rule_ask&quot;:&quot;ask the maker&quot;,&quot;rule_kw&quot;:&quot;%1$s, %2$s kW at 1 kW per m³&quot;,&quot;rulesnote_log&quot;:&quot;HUUM counts a log wall as uninsulated surface by its area instead of using a multiplier, so this calculator does not guess a HUUM figure for a log room.&quot;,&quot;rulesnote_cold&quot;:&quot;The makers disagree on how much a cold surface costs. The result above uses Harvia&#039;s figure, the middle one.&quot;,&quot;rulesnote_none&quot;:&quot;With no glass or stone to add, all three rules give the same volume.&quot;,&quot;live_check&quot;:&quot;Check the numbers.&quot;,&quot;live_electric&quot;:&quot;Electric heater: %1$s to %2$s kilowatts for a calculated volume of %3$s cubic meters, %4$s cubic feet.&quot;,&quot;live_wood&quot;:&quot;Wood-burning stove: look for one rated for %1$s cubic meters, %2$s cubic feet.&quot;}">
+    <div class="ssz-wrap">
+    <form class="ssz-form" aria-label="Room details" novalidate>
+        <fieldset class="ssz-field">
+            <legend class="ssz-label">Units</legend>
+            <div class="ssz-segs">
+                <label class="ssz-seg"><input type="radio" name="saunasizer-demo-unit" value="ft" checked><span>Feet and inches</span></label>
+                <label class="ssz-seg"><input type="radio" name="saunasizer-demo-unit" value="m"><span>Meters</span></label>
+            </div>
+        </fieldset>
+
+        <fieldset class="ssz-field" data-g="ft">
+            <legend class="ssz-label">Inside size of the hot room</legend>
+            <div class="ssz-dims">
+                                <div class="ssz-dim">
+                    <span class="ssz-dimname" id="saunasizer-demo-l">Length</span>
+                    <div class="ssz-pair">
+                        <span class="ssz-inp"><input type="number" inputmode="numeric" min="0" step="1" data-i="l-ft" aria-labelledby="saunasizer-demo-l saunasizer-demo-l-ftu" aria-describedby="saunasizer-demo-e-length"><i id="saunasizer-demo-l-ftu">ft</i></span>
+                        <span class="ssz-inp"><input type="number" inputmode="decimal" min="0" max="11.9" step="any" data-i="l-in" aria-labelledby="saunasizer-demo-l saunasizer-demo-l-inu" aria-describedby="saunasizer-demo-e-length"><i id="saunasizer-demo-l-inu">in</i></span>
+                    </div>
+                </div>
+                                <div class="ssz-dim">
+                    <span class="ssz-dimname" id="saunasizer-demo-w">Width</span>
+                    <div class="ssz-pair">
+                        <span class="ssz-inp"><input type="number" inputmode="numeric" min="0" step="1" data-i="w-ft" aria-labelledby="saunasizer-demo-w saunasizer-demo-w-ftu" aria-describedby="saunasizer-demo-e-width"><i id="saunasizer-demo-w-ftu">ft</i></span>
+                        <span class="ssz-inp"><input type="number" inputmode="decimal" min="0" max="11.9" step="any" data-i="w-in" aria-labelledby="saunasizer-demo-w saunasizer-demo-w-inu" aria-describedby="saunasizer-demo-e-width"><i id="saunasizer-demo-w-inu">in</i></span>
+                    </div>
+                </div>
+                                <div class="ssz-dim">
+                    <span class="ssz-dimname" id="saunasizer-demo-h">Ceiling height</span>
+                    <div class="ssz-pair">
+                        <span class="ssz-inp"><input type="number" inputmode="numeric" min="0" step="1" data-i="h-ft" aria-labelledby="saunasizer-demo-h saunasizer-demo-h-ftu" aria-describedby="saunasizer-demo-e-height"><i id="saunasizer-demo-h-ftu">ft</i></span>
+                        <span class="ssz-inp"><input type="number" inputmode="decimal" min="0" max="11.9" step="any" data-i="h-in" aria-labelledby="saunasizer-demo-h saunasizer-demo-h-inu" aria-describedby="saunasizer-demo-e-height"><i id="saunasizer-demo-h-inu">in</i></span>
+                    </div>
+                </div>
+                            </div>
+        </fieldset>
+
+        <fieldset class="ssz-field" data-g="m" hidden>
+            <legend class="ssz-label">Inside size of the hot room</legend>
+            <div class="ssz-nums">
+                                <label class="ssz-num"><span>Length</span><span class="ssz-inp"><input type="number" inputmode="decimal" min="0" step="any" data-i="l-m" aria-describedby="saunasizer-demo-e-length"><i>m</i></span></label>
+                                <label class="ssz-num"><span>Width</span><span class="ssz-inp"><input type="number" inputmode="decimal" min="0" step="any" data-i="w-m" aria-describedby="saunasizer-demo-e-width"><i>m</i></span></label>
+                                <label class="ssz-num"><span>Ceiling height</span><span class="ssz-inp"><input type="number" inputmode="decimal" min="0" step="any" data-i="h-m" aria-describedby="saunasizer-demo-e-height"><i>m</i></span></label>
+                            </div>
+        </fieldset>
+        <div class="ssz-errs">
+            <p class="ssz-err" id="saunasizer-demo-e-length" data-e="length" hidden></p>
+            <p class="ssz-err" id="saunasizer-demo-e-width" data-e="width" hidden></p>
+            <p class="ssz-err" id="saunasizer-demo-e-height" data-e="height" hidden></p>
+        </div>
+
+        <fieldset class="ssz-field">
+            <legend class="ssz-label">Surfaces with no insulation behind them</legend>
+            <div class="ssz-nums">
+                <label class="ssz-num"><span>Glass: door, window, wall</span><span class="ssz-inp"><input type="number" inputmode="decimal" min="0" step="any" data-i="glass" aria-describedby="saunasizer-demo-e-glass saunasizer-demo-hint"><i data-o="aunit"></i></span></label>
+                <label class="ssz-num"><span>Stone, tile, brick, concrete</span><span class="ssz-inp"><input type="number" inputmode="decimal" min="0" step="any" data-i="masonry" aria-describedby="saunasizer-demo-e-masonry saunasizer-demo-hint"><i data-o="aunit"></i></span></label>
+            </div>
+            <p class="ssz-err" id="saunasizer-demo-e-glass" data-e="glass" hidden></p>
+            <p class="ssz-err" id="saunasizer-demo-e-masonry" data-e="masonry" hidden></p>
+            <p class="ssz-hint" id="saunasizer-demo-hint" data-o="areahint"></p>
+            <label class="ssz-check"><input type="checkbox" data-i="log"><span>The inside walls are bare log, with no insulation or paneling</span></label>
+        </fieldset>
+
+        <fieldset class="ssz-field">
+            <legend class="ssz-label">Heater</legend>
+            <div class="ssz-segs">
+                <label class="ssz-seg"><input type="radio" name="saunasizer-demo-heater" value="electric" checked><span>Electric</span></label>
+                <label class="ssz-seg"><input type="radio" name="saunasizer-demo-heater" value="wood"><span>Wood-burning</span></label>
+            </div>
+        </fieldset>
+    </form>
+
+    <div class="ssz-out">
+        <div class="ssz-result">
+            <p class="ssz-kicker" data-o="kicker">Heater size for this room</p>
+            <p class="ssz-headline" data-o="headline">Enter the room size</p>
+            <p class="ssz-sub" data-o="sub">The calculator needs JavaScript to work out the result.</p>
+            <p class="ssz-sr" role="status" aria-live="polite" data-o="live"></p>
+            <dl class="ssz-stats" data-o="stats" hidden></dl>
+            <ul class="ssz-notes" data-o="notes" hidden></ul>
+        </div>
+
+        <p class="ssz-callout" role="note"><strong>Always confirm with the heater manufacturer and a licensed electrician.</strong> This is a rule-of-thumb estimate. It cannot see your insulation, vents, climate or wiring. The manual of the heater you buy has the final say on room volume, clearances, breaker and wire size.</p>
+
+        <div class="ssz-box" data-o="usebox" hidden>
+            <p class="ssz-h">How to use this number</p>
+            <ul class="ssz-list" data-o="use"></ul>
+        </div>
+
+                <div class="ssz-box" data-o="rulesbox" hidden>
+            <p class="ssz-h">The same room by each published rule</p>
+            <div class="ssz-scroll" tabindex="0" role="region" aria-label="The same room by each published rule">
+                <table class="ssz-rules">
+                    <thead><tr><th scope="col">Rule</th><th scope="col">Glass and stone count as</th><th scope="col">Calculated volume</th></tr></thead>
+                    <tbody data-o="rules"></tbody>
+                </table>
+            </div>
+            <p class="ssz-hint" data-o="rulesnote"></p>
+        </div>
+        
+                <details class="ssz-method">
+            <summary>How the size is worked out</summary>
+            <ol>
+                                <li><strong>Room volume.</strong> Length times width times ceiling height, measured inside the hot room.</li>
+                                <li><strong>Add the cold surfaces.</strong> Glass, stone, tile, brick and concrete with no insulation behind them soak up heat. Harvia counts each square meter of such surface as 1.2 m³ of extra room (about 3.9 cu ft for each sq ft). HUUM counts 1 m³.</li>
+                                <li><strong>Log walls.</strong> If the inside walls are bare log, Harvia multiplies the room volume by 1.5.</li>
+                                <li><strong>Volume to power.</strong> Harvia and HUUM both put the average at 1 kW of heater power for each cubic meter of calculated volume. That is the top of the range shown.</li>
+                                <li><strong>The bottom of the range.</strong> Harvia's own worked example sizes a calculated volume of about 8.5 m³ at a minimum of 6 kW. That is the same ratio as the shortcut many North American retailers quote, 1 kW per 50 cu ft.</li>
+                                <li><strong>Wood-burning stoves</strong> are sold by the room volume they suit, not by kilowatts, so for a wood stove the result is the calculated volume alone.</li>
+                            </ol>
+        </details>
+            </div>
+    </div>
+</div>
+    </div>
+  </section>
+
+  <section class="wrap" id="download" aria-labelledby="dl-h">
+    <h2 id="dl-h">Download</h2>
+    <table class="tbl">
+      <tbody>
+        <tr><th scope="row">Latest version</th><td>1.0.0, released November 29, 2026</td></tr>
+        <tr><th scope="row">Package</th><td><a href="dist/mod_saunasizer-1.0.0.zip" download>mod_saunasizer-1.0.0.zip</a> (site module, installs with the Joomla installer)</td></tr>
+        <tr><th scope="row">Joomla</th><td>4.4 and 5.x. Tested on Joomla 5.4 with PHP 8.3</td></tr>
+        <tr><th scope="row">PHP</th><td>7.2.5 or newer (whatever your Joomla version needs)</td></tr>
+        <tr><th scope="row">License</th><td><a href="LICENSE">GNU General Public License version 2 or later</a></td></tr>
+        <tr><th scope="row">Updates</th><td>Through the Joomla updater. Update server: <a href="updates.xml">updates.xml</a></td></tr>
+        <tr><th scope="row">Price</th><td>Free. No pro version, no registration.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="wrap docs" id="docs" aria-labelledby="docs-h">
+    <h2 id="docs-h">Documentation</h2>
+
+    <h3>Install</h3>
+    <ol>
+      <li>Download <a href="dist/mod_saunasizer-1.0.0.zip" download>mod_saunasizer-1.0.0.zip</a>. Do not unzip it.</li>
+      <li>In the Joomla administrator open <strong>System &rarr; Install &rarr; Extensions</strong> and drop the ZIP on the <strong>Upload Package File</strong> tab.</li>
+      <li>Open <strong>Content &rarr; Site Modules &rarr; New</strong> and pick <strong>SaunaSizer - Sauna Heater Size Calculator</strong>.</li>
+      <li>Give it a title, choose a position, set <strong>Menu Assignment</strong> and save. The calculator shows up on the pages you assigned.</li>
+    </ol>
+    <p>To place it inside an article, put the module in a custom position and load it with <code>{loadposition yourposition}</code>, or use <code>{loadmoduleid ID}</code> with the module's ID.</p>
+
+    <h3>Options</h3>
+    <table class="tbl">
+      <thead><tr><th scope="col">Option</th><th scope="col">What it does</th><th scope="col">Default</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Default Units</th><td>Feet and inches or meters when the form opens. Visitors can switch.</td><td>Feet and inches</td></tr>
+        <tr><th scope="row">Default Heater</th><td>Electric or wood-burning.</td><td>Electric</td></tr>
+        <tr><th scope="row">Rule Comparison Table</th><td>Shows the same room worked out by the Harvia, HUUM and HUUM North American rules.</td><td>Show</td></tr>
+        <tr><th scope="row">How It Is Worked Out</th><td>A short, collapsible list of the rules under the result.</td><td>Show</td></tr>
+        <tr><th scope="row">Load Module Styles</th><td>Turn off if your template styles the calculator.</td><td>Yes</td></tr>
+        <tr><th scope="row">Credit Line</th><td>A small "Calculator: SaunaSizer by DIVELUX" line linking to this page.</td><td>Hide</td></tr>
+      </tbody>
+    </table>
+    <p>The usual Advanced options (layout override, module class) work as in any Joomla module.</p>
+
+    <h3>Styling and overrides</h3>
+    <p>The styles are scoped to <code>.saunasizer</code> and use your template's fonts. Colors are custom properties, so a few lines in your template's <code>user.css</code> are enough:</p>
+    <pre><code>.saunasizer {
+  --ssz-ink: #102a43;      /* text and selected buttons */
+  --ssz-accent: #d9480f;   /* left edge of the warning box */
+  --ssz-card: #ffffff;     /* form background */
+}</code></pre>
+    <p>The layout follows the width of the module position, not the screen: one column in a sidebar, form and result side by side in a wide position. For a full layout override copy <code>modules/mod_saunasizer/tmpl/default.php</code> to <code>templates/YOUR_TEMPLATE/html/mod_saunasizer/default.php</code> and keep the <code>data-i</code>, <code>data-o</code> and <code>data-e</code> attributes the script looks for.</p>
+
+    <h3>Translations</h3>
+    <p>Every word the visitor sees, including the text the script writes, comes from <code>language/en-GB/mod_saunasizer.ini</code>. To translate, copy it to your language folder under the same name (for example <code>language/de-DE/mod_saunasizer.ini</code>) and translate the values. Keep the <code>%s</code> and <code>%1$s</code> placeholders. You can also change single strings with <strong>System &rarr; Language Overrides</strong>.</p>
+
+    <h3>How the size is worked out</h3>
+    <p>All numbers come from heater makers' published sizing guidance. None are ours.</p>
+    <ol>
+      <li><strong>Room volume</strong> = length &times; width &times; ceiling height, measured inside the hot room.</li>
+      <li><strong>Cold surfaces.</strong> Each square meter of glass, stone, tile, brick or concrete with no insulation behind it counts as 1.2 m&sup3; of extra volume (Harvia). HUUM uses 1 m&sup3;, a HUUM North American sizing sheet 4.92 cu ft per sq ft (1.5 m&sup3; per m&sup2;). The result uses Harvia's 1.2 and the table shows all three.</li>
+      <li><strong>Log walls.</strong> If the inside walls are bare log, the room volume is multiplied by 1.5 (Harvia).</li>
+      <li><strong>Power.</strong> The top of the range is 1 kW per m&sup3; of calculated volume (Harvia and HUUM). The bottom is 1 kW per 50 cu ft, which matches Harvia's own worked example of about 8.5 m&sup3; at a minimum of 6 kW.</li>
+      <li><strong>Wood-burning stoves</strong> are sold by the room volume they suit, so for a wood stove the module shows the calculated volume only.</li>
+    </ol>
+    <p>Sources: Harvia support, <a href="https://support.harvia.com/hc/en-gb/articles/22158995674524-How-do-I-select-the-correct-heater-power">How do I select the correct heater power?</a>; HUUM, <a href="https://huum.eu/how-to-dimension-a-sauna-heater-find-the-proper-power-for-your-sauna/">How to dimension a sauna heater</a>. The module always tells visitors to confirm the size with the heater manufacturer and a licensed electrician.</p>
+
+    <h3>Privacy and performance</h3>
+    <p>The module loads one small stylesheet and two small scripts from your own site (about 30 KB before compression), only on pages where the module is shown. It makes no outside requests, sets no cookies and stores nothing in the database. Uninstalling removes all of its files.</p>
+
+    <h3>Changelog</h3>
+    <p><strong>1.0.0</strong> (November 29, 2026). First release.</p>
+  </section>
+
+  <section class="wrap" id="support" aria-labelledby="support-h">
+    <h2 id="support-h">Support</h2>
+    <p>Found a bug or have a question? Open an issue at <a href="https://github.com/divelux/saunasizer-joomla/issues">github.com/divelux/saunasizer-joomla/issues</a>. Please include your Joomla and PHP versions and the room numbers you entered. Pull requests with translations are welcome.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><strong>Made by DIVELUX</strong>, a small family brand in Irvine, California that makes handmade wool sauna hats. <a href="https://diveluxsaunahat.com">diveluxsaunahat.com</a></p>
+    <p>More free sauna calculators and printables: <a href="https://diveluxsaunahat.com/pages/sauna-tools">diveluxsaunahat.com/pages/sauna-tools</a></p>
+    <p>SaunaSizer for Joomla is free software under the GNU GPL version 2 or later. Joomla! is a trademark of Open Source Matters, Inc.; this module is not affiliated with or endorsed by Open Source Matters or the Joomla! Project.</p>
+  </div>
+</footer>
+<script src="mod_saunasizer/media/js/heater.js" defer></script>
+<script src="mod_saunasizer/media/js/saunasizer.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://developer.joomla.org/schemas/json-schema/web_assets.json",
+  "name": "mod_saunasizer",
+  "version": "1.0.0",
+  "description": "SaunaSizer sauna heater size calculator",
+  "license": "GPL-2.0-or-later",
+  "assets": [
+    {
+      "name": "mod_saunasizer.heater",
+      "type": "script",
+      "uri": "mod_saunasizer/heater.js",
+      "attributes": { "defer": true },
+      "version": "1.0.0"
+    },
+    {
+      "name": "mod_saunasizer.calculator",
+      "type": "script",
+      "uri": "mod_saunasizer/saunasizer.js",
+      "dependencies": ["mod_saunasizer.heater"],
+      "attributes": { "defer": true },
+      "version": "1.0.0"
+    },
+    {
+      "name": "mod_saunasizer.calculator",
+      "type": "style",
+      "uri": "mod_saunasizer/saunasizer.css",
+      "version": "1.0.0"
+    }
+  ]
+}
